@@ -6,6 +6,7 @@ import json
 
 client=Groq(api_key=os.getenv("GROQ_API_KEY"))
 # Create your views here.
+
 def chatbot_view(request):
     if request.method=="POST":
         user_message=request.POST.get("user_message","")
